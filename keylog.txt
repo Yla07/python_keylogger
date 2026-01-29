@@ -1,0 +1,31 @@
+2026-01-29 11:19:35,174: Key pressed: a
+2026-01-29 11:19:35,317: Key pressed: d
+2026-01-29 11:19:35,509: Key pressed: a
+2026-01-29 11:19:35,653: Key pressed: m
+2026-01-29 11:19:35,893: Special key pressed: Key.space
+2026-01-29 11:19:37,734: Key pressed: =
+2026-01-29 11:19:37,877: Key pressed: =
+2026-01-29 11:19:38,037: Key pressed: =
+2026-01-29 11:19:38,630: Special key pressed: Key.backspace
+2026-01-29 11:19:38,790: Special key pressed: Key.backspace
+2026-01-29 11:19:38,965: Special key pressed: Key.backspace
+2026-01-29 11:19:39,125: Special key pressed: Key.backspace
+2026-01-29 11:19:39,285: Special key pressed: Key.backspace
+2026-01-29 11:19:39,446: Special key pressed: Key.backspace
+2026-01-29 11:19:39,637: Special key pressed: Key.backspace
+2026-01-29 11:19:39,941: Special key pressed: Key.backspace
+2026-01-29 11:19:41,926: Key pressed: d
+2026-01-29 11:19:42,102: Key pressed: s
+2026-01-29 11:19:42,134: Key pressed: a
+2026-01-29 11:19:42,358: Key pressed: d
+2026-01-29 11:19:42,518: Key pressed: a
+2026-01-29 11:19:42,566: Key pressed: d
+2026-01-29 11:19:42,774: Key pressed: s
+2026-01-29 11:19:43,078: Key pressed: g
+2026-01-29 11:19:43,254: Key pressed: g
+2026-01-29 11:19:43,446: Key pressed: g
+2026-01-29 11:19:43,750: Key pressed: t
+2026-01-29 11:19:43,958: Key pressed: t
+2026-01-29 11:19:44,117: Key pressed: t
+2026-01-29 11:19:58,586: Key pressed: `
+2026-01-29 11:19:59,062: Special key pressed: Key.esc
